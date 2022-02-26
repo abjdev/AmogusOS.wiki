@@ -1,0 +1,6 @@
+- neofetch
+- time
+- date
+- shutdown
+- reboot
+- ls
